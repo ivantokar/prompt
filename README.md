@@ -24,7 +24,7 @@ Add Prompt to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/yourusername/Prompt.git", from: "1.0.0")
+    .package(url: "https://github.com/ivantokar/prompt.git", from: "1.0.0")
 ]
 ```
 
@@ -34,7 +34,7 @@ Then add it to your target:
 .target(
     name: "YourTarget",
     dependencies: [
-        .product(name: "Prompt", package: "Prompt")
+        .product(name: "Prompt", package: "prompt")
     ]
 )
 ```
