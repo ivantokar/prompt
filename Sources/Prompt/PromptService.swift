@@ -324,7 +324,7 @@ public struct PromptService {
         var originalTermios = termios()
         tcgetattr(STDIN_FILENO, &originalTermios)
         var raw = originalTermios
-        raw.c_lflag &= ~UInt(ICANON | ECHO)
+        raw.c_lflag &= ~tcflag_t(ICANON | ECHO)
         tcsetattr(STDIN_FILENO, TCSAFLUSH, &raw)
 
         // Hide cursor
